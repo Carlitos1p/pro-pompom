@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Tela Inicial */
+.tela1 {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+/* Botão */
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color:#ff4d6d;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Tela 2 escondida */
+.tela2 {
+    display: none;
+    transform: 40px;
+ }
+
+ /* Fotos */
+ .foto img {
+    width: 300px;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+    opacity: 0;
+    transform: translateY(0);
+ }
+
+ /* Quando aparece */
+ .foto img.ativa {
+    opacity: 1;
+    transform: translateY(0);
+ }
+
+ /* Carta */
+ .carta {
+    display: none;
+    margin-top: 20px;
+    font-size: 20px; 
+ }
+
+  /* Corações */
+  .coracao {
+  position: fixed;
+  top: -10px;
+  left: 0;
+  font-size: 20px;
+  animation: cair 5s linear infinite;
+  transition: transform 5s linear;
+}
+
+
+ @keyframes cair {
+    0% { top: -10px; opacity: 1; }
+    100% { top: 100vh; opacity: 0; }
+ }
+
+ 
+
